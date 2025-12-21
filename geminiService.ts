@@ -2,11 +2,13 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { Borrower, ActionLog } from "./types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+// Safety check for process.env in browser environments
+const apiKey = typeof process !== 'undefined' && process.env ? process.env.API_KEY : '';
+const ai = new GoogleGenAI({ apiKey });
 
 export async function getCollectionStrategy(borrower: Borrower, logs: ActionLog[]) {
   const prompt = `
-    Analyze this borrower's collection case for "ISABEL Fintech".
+    Analyze this borrower's collection case for "Milan Lending Corporation".
     
     BORROWER PROFILE:
     - Name: ${borrower.fullName}

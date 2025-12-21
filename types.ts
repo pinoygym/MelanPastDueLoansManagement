@@ -7,8 +7,8 @@ export enum WorkflowStatus {
   MOVING = 'MOVING',
   NOT_MOVING = 'NOT_MOVING',
   DEMAND_QUEUE = 'DEMAND_QUEUE',
-  FIRST_DEMAND_SENT = '1ST_DEMAND_SENT',
-  SECOND_DEMAND_SENT = '2ND_DEMAND_SENT',
+  FIRST_DEMAND = '1ST_DEMAND',
+  SECOND_DEMAND = '2ND_DEMAND',
   SMALL_CLAIMS = 'SMALL_CLAIMS',
   WRITE_OFF = 'WRITE_OFF'
 }
@@ -29,7 +29,7 @@ export interface Borrower {
 export interface ActionLog {
   id: string;
   borrowerId: string;
-  actionType: 'CALL' | 'SMS' | 'LETTER' | 'VISIT' | 'STATUS_CHANGE' | 'PAYMENT';
+  actionType: 'CALL' | 'SMS' | 'LETTER' | 'EMAIL' | 'VISIT' | 'STATUS_CHANGE' | 'PAYMENT';
   notes: string;
   createdAt: string;
 }

@@ -1,5 +1,5 @@
 {
-  "name": "isabel---fintech-lending-collection-system",
+  "name": "milan-lending-corporation---fintech-lending-collection-system",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,11 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "lucide-react": "^0.562.0",
-    "@google/genai": "^1.34.0",
-    "react-dom": "^19.2.3",
-    "react": "^19.2.3",
-    "framer-motion": "^12.23.26"
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.462.0",
+    "@google/genai": "1.34.0",
+    "framer-motion": "11.13.1",
+    "@react-pdf/renderer": "4.1.0",
+    "file-saver": "2.0.5"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
